@@ -1,5 +1,7 @@
 # honest-nfz-mcp
 
+[![bartosz-kuc/honest-nfz-mcp MCP server](https://glama.ai/mcp/servers/bartosz-kuc/honest-nfz-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartosz-kuc/honest-nfz-mcp)
+
 Local MCP server for the **Polish National Health Fund (NFZ) public API** — waiting lists ("kolejki") and the medical-service dictionary. No authentication required.
 
 Part of the [honest-mcp family](https://github.com/bartosz-kuc?tab=repositories) of small, auditable, local-first MCP servers.
