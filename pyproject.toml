@@ -3,8 +3,8 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "nfz-mcp"
-version = "0.1.0"
+name = "honest-nfz-mcp"
+version = "0.2.0"
 description = "Local MCP server for Polish NFZ waiting lists and medical service search."
 readme = "README.md"
 license = "MIT"
@@ -33,14 +33,15 @@ Repository = "https://github.com/bartosz-kuc/honest-nfz-mcp"
 Issues = "https://github.com/bartosz-kuc/honest-nfz-mcp/issues"
 
 [project.scripts]
-nfz-mcp = "nfz_mcp:sync_main"
+honest-nfz-mcp = "honest_nfz_mcp:sync_main"
+nfz-mcp = "honest_nfz_mcp:sync_main"
 
 [tool.hatch.build.targets.wheel]
 sources = ["."]
 only-include = ["server.py"]
 
 [tool.hatch.build.targets.wheel.force-include]
-"server.py" = "nfz_mcp.py"
+"server.py" = "honest_nfz_mcp.py"
 
 [tool.hatch.build.targets.sdist]
 include = ["server.py", "README.md", "LICENSE", "SECURITY.md", "pyproject.toml"]

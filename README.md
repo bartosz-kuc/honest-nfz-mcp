@@ -1,5 +1,7 @@
 # honest-nfz-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-nfz-mcp -->
+
 [![bartosz-kuc/honest-nfz-mcp MCP server](https://glama.ai/mcp/servers/bartosz-kuc/honest-nfz-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bartosz-kuc/honest-nfz-mcp)
 
 Local MCP server for the **Polish National Health Fund (NFZ) public API** — waiting lists ("kolejki") and the medical-service dictionary. No authentication required.
@@ -59,6 +61,29 @@ Claude Desktop `claude_desktop_config.json`:
   }
 }
 ```
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-nfz-mcp`, so you can skip the clone and the venv. With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+claude mcp add nfz -- uvx honest-nfz-mcp
+```
+
+Claude Desktop `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "nfz": {
+      "command": "uvx",
+      "args": ["honest-nfz-mcp"]
+    }
+  }
+}
+```
+
+`pip install honest-nfz-mcp` works too; it installs the `honest-nfz-mcp` command.
 
 ## Example usage
 
