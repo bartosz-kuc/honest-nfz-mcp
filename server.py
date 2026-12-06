@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """nfz-mcp — MCP server for the Polish National Health Fund (NFZ) public API.
 
 Wraps https://api.nfz.gov.pl/ — NFZ's public REST API for waiting list
